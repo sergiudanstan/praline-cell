@@ -1,6 +1,6 @@
 {
   "name": "praline-cell",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "Browser digital twin of a praline packing cell: a delta robot and two Epson T3 SCARA robots",
   "license": "MIT",
